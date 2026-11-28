@@ -1,0 +1,6 @@
+{
+  "name": "ENES ÖZTÜRK — SYSTEMGUARD PRO v1.0",
+  "description": "Enes Öztürk tarafından tasarlanan kişisel donanım ve sistem telemetri merkezi. Gerçek zamanlı çekirdek telemetrisi ve saf C++20 Windows Native kaynak kodları.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
